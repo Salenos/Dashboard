@@ -1,0 +1,41 @@
+/* Убираем стили Vite по умолчанию */
+#root {
+  /* max-width: 1280px; - Убираем */
+  margin: 0;
+  padding: 0;
+  text-align: left; /* Pico.css сам разберется */
+}
+
+/* Оборачиваем наш Дашборд в "контейнер",
+  чтобы он был красиво отцентрован.
+*/
+.app-container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Сделаем pre-блок (для кода установки) 
+  красивее и удобнее для копирования
+*/
+pre {
+  background-color: var(--pico-secondary-background);
+  padding: 1rem;
+  border-radius: var(--pico-border-radius);
+  overflow-x: auto; /* Добавляем прокрутку, если код не влезает */
+  font-size: 0.9em;
+}
+
+/* Улучшаем форму входа
+*/
+form {
+  max-width: 500px;
+  margin: 2rem auto;
+  border: 1px solid var(--pico-card-border-color);
+  padding: 2rem;
+  border-radius: var(--pico-card-border-radius);
+}
+
+form h2 {
+  margin-top: 0;
+}
